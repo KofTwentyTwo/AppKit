@@ -24,7 +24,7 @@ internal static class SampleApp
       Website = new Uri("https://kof22.com"),
       Copyright = "Copyright (c) 2026 James Maes",
       Brand = new AppBrand { IconSvgPath = "Assets/Brand/app-icon.svg", IconIcoPath = "Assets/Brand/app.ico" },
-      Attributions =
+      Attributions = (Attribution[])
       [
          new("KofTwentyTwo.AppKit", "MIT License"),
          new("Velopack", "MIT License"),
