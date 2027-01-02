@@ -23,4 +23,4 @@ Keep platform adapters out of the core. UI tests drive the desktop and need an i
 
 ## Differences
 
-Maintainers handle merging and publication. Sign commits and include DCO sign-off.
+Sign commits and include DCO sign-off.
