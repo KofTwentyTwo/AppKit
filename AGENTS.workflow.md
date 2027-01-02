@@ -20,8 +20,10 @@ pwsh ../standards/tools/Test-RepoConformance.ps1 -LocalPath . -StaticOnly
 ## Rules
 
 - GitHub Flow: topic branch `<type>/<desc>` → PR to `main` → squash merge. No `dev` branch.
-  Conventional Commit titles, `git commit -s` (DCO), signed commits. Agents never merge,
-  tag, release, or change repository settings.
+  Conventional Commit titles, `git commit -s` (DCO), signed commits. Never push directly to `main`.
+- Follow `practice/changes.md` for independent review before each commit and clearance before
+  each push. Agents squash-merge current, cleared PRs after all required checks and approvals.
+  Use protected workflows for authorized settings changes, tags and publication. Verify the result.
 - Zero warnings; 100% line coverage for `KofTwentyTwo.AppKit` and `KofTwentyTwo.AppKit.Updates`.
 - Testable logic lives in those two packages; WinUI/WPF packages hold views and adapters only.
 - UI packages are code-built (no XAML) so they work unpackaged; keep WinUI and WPF in step,
